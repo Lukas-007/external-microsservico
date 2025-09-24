@@ -1,0 +1,13 @@
+# PRE-REQUISITOS
+
+nodeJs v22.19.0
+
+# INICIAR PROJETO
+
+npm install express
+
+node server.js
+
+# TESTE VIA NAVEGADOR
+
+http://localhost:3000/external
